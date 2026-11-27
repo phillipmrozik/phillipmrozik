@@ -2,19 +2,26 @@
 
 **AI Automation Specialist** based in Mielec, Poland.
 
-I've been deep into AI and automation for a long time, and I'm not limited to a handful of things I know how to build. Whatever a company needs, I can design and deliver it: AI agents, chatbots, integrations, lead generation, reporting, document processing and custom systems tailored to the business.
+I build AI agents and automations in **n8n** that take repetitive work off people's hands, so a team can focus on what actually makes money.
 
-I can also analyze a company's processes, point out what can be automated, and suggest where AI can save time and money, before building anything.
+**What I build:**
+- 🤖 **AI agents** that answer questions, handle customer messages and work with company data
+- 🔗 **Integrations** that connect the tools a company already uses (CRM, email, Telegram, Google Workspace, databases)
+- 📊 **Reports and analytics** that land in your inbox or Telegram automatically, so nobody has to dig through spreadsheets
+- 📄 **Document and data processing**: reading, sorting and moving data without manual copy-paste
+- ⚙️ **Custom systems** built around how a specific company works, from one simple automation to a full multi-step process
+
+**Why it matters for a business:** fewer hours lost on manual tasks, faster answers for clients and fewer human errors. That means **saved time and saved money**.
+
+I also care about the parts that make AI safe to use in a real company: **security, testing and cost tracking**. Every system I build is measured, not just "it seems to work".
 
 ## 🛠 Stack
-n8n • AI Agents • AI Systems • Claude API • OpenAI API • and many other APIs • Webhooks • REST APIs • Google Workspace • JavaScript • Python
+n8n • AI Agents • OpenAI API • Claude API • PostgreSQL / SQL • Supabase • REST APIs • Webhooks • Telegram Bot API • Google Workspace
+
+📚 Currently learning: advanced SQL, JavaScript
 
 ## 📂 Projects
 Coming soon. Each project will include a description, workflow diagram and demo.
-
-## 🎓 Education
-- Harvard CS50x
-- Anthropic: courses on building with the Claude API
 
 ## 📫 Contact
 - Email: mrozikdigital@gmail.com
