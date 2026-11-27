@@ -18,10 +18,9 @@ I also care about the parts that make AI safe to use in a real company: **securi
 ## 🛠 Stack
 n8n • AI Agents • OpenAI API • Claude API • PostgreSQL / SQL • Supabase • REST APIs • Webhooks • Telegram Bot API • Google Workspace
 
-📚 Currently learning: advanced SQL, JavaScript
 
 ## 📂 Projects
-Coming soon. Each project will include a description, workflow diagram and demo.
+Check out my repositories below 👇 More projects coming soon.
 
 ## 📫 Contact
 - Email: mrozikdigital@gmail.com
